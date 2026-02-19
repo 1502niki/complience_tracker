@@ -1,0 +1,8 @@
+touch .gitignore
+```
+
+Add this inside it:
+```
+node_modules
+dist
+.env
